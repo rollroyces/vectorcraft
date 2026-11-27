@@ -58,7 +58,7 @@ jobs:
           name: vectorcraft-windows-arm64
           path: dist/arm64/*
           if-no-files-found: error
-          retention-days: 7
+          retention-days: 2
 
   install:
     name: install and run on ARM64
